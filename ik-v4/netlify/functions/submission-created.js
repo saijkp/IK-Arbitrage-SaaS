@@ -54,7 +54,7 @@ function draftReply(form, data) {
   if (/^yes/i.test(data.design_support || '')) {
     lines.push('You mentioned design support. Our in-house designer can prepare room layouts, a mood board and a product schedule for a fixed fee agreed before we start, credited against your order if you go ahead.', '');
   }
-  lines.push('Once we have these, we will come back with factory options and pricing within 48 hours.', '', 'Kind regards,', 'Sai', 'IK ENG | 07767 990007 | ikeng.co.uk');
+  lines.push('Once we have these, we will send factory options and pricing as soon as the factory quotes are in.', '', 'Kind regards,', 'Sai', 'IK ENG | 07767 990007 | ikeng.co.uk');
   return lines.join('\n');
 }
 
