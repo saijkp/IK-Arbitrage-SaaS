@@ -42,16 +42,24 @@ function closeModal(id) { document.getElementById(id).classList.remove('open'); 
       submitting = false;
       return;
     }
-    // The sign-up is already recorded above, so a failed email send is not shown as an error.
+    // Capture is complete. Do not ask for another form submission if email fails.
+    let delivered = false;
     try {
-      await fetch('/.netlify/functions/send-guide', {
+      const response = await fetch('/.netlify/functions/send-guide', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email })
+        body: JSON.stringify({ name, email }),
+        signal: AbortSignal.timeout(20000)
       });
+      delivered = response.ok && (await response.json()).sent === true;
     } catch (err) { console.error('Guide email send failed', err); }
     if (window._ikGtmLoaded && Array.isArray(window.dataLayer)) window.dataLayer.push({ event: 'generate_lead', form_name: 'guide_download' });
-    document.getElementById('guide-success').classList.add('show');
+    const success = document.getElementById('guide-success');
+    success.setAttribute('role', 'status');
+    if (!delivered) {
+      success.textContent = 'Your request is recorded, but we could not confirm the guide email was sent. Please email sai@ikeng.co.uk for a copy; you do not need to submit this form again.';
+    }
+    success.classList.add('show');
     form.style.display = 'none';
   });
 })();
