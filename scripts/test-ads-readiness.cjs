@@ -340,6 +340,9 @@ for (const file of ['garden-room-sourcing-china.html', 'buying-a-garden-room-fro
   if (file.startsWith('buying-')) assert.equal(schemas.find(s => s['@type'] === 'Article').datePublished, '2026-11-23');
 }
 const intentionalChanges = {
+  'kitchen-cabinets-sourcing-china.html': ['title'],
+  'bathroom-sourcing-china.html': ['title'],
+  'sauna-sourcing-china.html': ['title'],
   'collection.html': ['title', 'h1'],
   'collection-kitchens.html': ['title', 'h1'],
   'collection-wardrobes.html': ['title', 'h1'],
@@ -372,13 +375,13 @@ const furnitureIntents = [
     "furniture-sourcing-china.html",
     "Furniture Sourcing from China to the UK | IK ENG",
     "Furniture Sourcing from China to the UK",
-    "Source furniture from China with IK ENG. Compare suppliers, agree specifications and samples, arrange inspections and coordinate delivery to your UK address."
+    "Source furniture for UK property projects with specification, factory checks and delivery planning. Send your furniture schedule for suitable options."
   ],
   [
     "property-developers.html",
-    "Furniture Packs & Show Homes for UK Developers | IK ENG",
-    "Furniture Packs and Show Homes for Property Developers",
-    "Plan developer furniture packs and show homes with IK ENG. Source to unit layouts, approve finishes and coordinate inspection and delivery around handover."
+    "Furniture Packs for Property Developers | IK ENG",
+    "Furniture packs for property developers",
+    "Source furniture packs, kitchens and fitted interiors for UK developments. Send unit counts, room schedules and delivery dates for a defined project quotation."
   ],
   [
     "furniture-for-multiple-properties.html",
@@ -388,9 +391,9 @@ const furnitureIntents = [
   ],
   [
     "whole-house-furniture-package.html",
-    "Whole House Furniture Packages UK | IK ENG",
+    "Whole House Furniture Packages from China for UK | IK ENG",
     "Whole House Furniture Packages for Individual Properties",
-    "Furnish one property with a whole-house furniture package from China. Agree a room schedule, finishes, inspections and delivery scope with IK ENG."
+    "Plan kitchens, wardrobes, bathrooms and furniture for your UK home. Send plans and a room schedule for a scoped sourcing and delivery quotation."
   ],
   [
     "interior-design-studios.html",
