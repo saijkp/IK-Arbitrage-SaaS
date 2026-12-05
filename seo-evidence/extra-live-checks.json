@@ -1,0 +1,33 @@
+{
+  "https://www.ikeng.co.uk/shipping-from-china-to-uk.html?gclid=SEO_AUDIT&utm_source=google": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/shipping-from-china-to-uk.html?gclid=SEO_AUDIT&utm_source=google",
+    "chain": [
+      [
+        301,
+        "https://www.ikeng.co.uk/shipping-from-china-to-uk.html?gclid=SEO_AUDIT&utm_source=google",
+        "https://ikeng.co.uk/shipping-from-china-to-uk.html?gclid=SEO_AUDIT&utm_source=google"
+      ]
+    ]
+  },
+  "https://ikeng.co.uk/__seo_audit_missing_20261205": {
+    "status": 404,
+    "final": "https://ikeng.co.uk/__seo_audit_missing_20261205",
+    "chain": []
+  },
+  "https://ikeng.co.uk/garden-room-sourcing-china": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/garden-room-sourcing-china",
+    "chain": []
+  },
+  "https://ikeng.co.uk/projects": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/projects",
+    "chain": []
+  },
+  "https://ikeng.co.uk/sauna-sourcing-china": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/sauna-sourcing-china",
+    "chain": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "http://ikeng.co.uk/": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/",
+    "chain": [
+      [
+        301,
+        "http://ikeng.co.uk/",
+        "https://ikeng.co.uk/"
+      ]
+    ],
+    "body": "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n<head>\r\n<!-- Google Tag Manager: gated behind cookie consent, see /cookie-consent.js -->\r\n<script defer=\"\" src=\"/cookie-consent.js\"></script>\r\n<script defer src=\"/lead-source.js\"></script>\r\n<meta charset=\"utf-8\"/>\r\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/>\r\n<title>China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG</title>\r\n<meta content=\"China sourcing for UK homes, property developers and HMO landlords. Kitchens, furniture and interiors, a reply within 48 hours and a clear 3\u20135% sourcing fee.\" name=\"description\"/>\r\n<link href=\"https://ikeng.co.uk/\" rel=\"canonical\"/>\r\n<meta content=\"website\" property=\"og:type\"/>\r\n<meta content=\"IK ENG\" property=\"og:site_name\"/>\r\n<meta content=\"China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG\" property=\"og:title\"/>\r\n<meta content=\"China sourcing for UK homes, property developers and HMO landlords. Kitchens, furniture and interiors, a reply within 48 hours and a clear 3\u20135% sourcing fee.\" property=\"og:description\"/>\r\n<meta content=\"https://ikeng.co.uk/\" property=\"og:url\"/>\r\n<meta content=\"https://ikeng.co.uk/og-image.png\" property=\"og:image\"/>\r\n<meta content=\"1200\" property=\"og:image:width\"/>\r\n<meta content=\"630\" property=\"og:image:height\"/>\r\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\r\n<meta content=\"China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG\" name=\"twitter:title\"/>\r\n<meta content=\"China sourcing for UK homes, prop"
+  },
+  "http://www.ikeng.co.uk/": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/",
+    "chain": [
+      [
+        301,
+        "http://www.ikeng.co.uk/",
+        "https://www.ikeng.co.uk/"
+      ],
+      [
+        301,
+        "https://www.ikeng.co.uk/",
+        "https://ikeng.co.uk/"
+      ]
+    ],
+    "body": "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n<head>\r\n<!-- Google Tag Manager: gated behind cookie consent, see /cookie-consent.js -->\r\n<script defer=\"\" src=\"/cookie-consent.js\"></script>\r\n<script defer src=\"/lead-source.js\"></script>\r\n<meta charset=\"utf-8\"/>\r\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/>\r\n<title>China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG</title>\r\n<meta content=\"China sourcing for UK homes, property developers and HMO landlords. Kitchens, furniture and interiors, a reply within 48 hours and a clear 3\u20135% sourcing fee.\" name=\"description\"/>\r\n<link href=\"https://ikeng.co.uk/\" rel=\"canonical\"/>\r\n<meta content=\"website\" property=\"og:type\"/>\r\n<meta content=\"IK ENG\" property=\"og:site_name\"/>\r\n<meta content=\"China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG\" property=\"og:title\"/>\r\n<meta content=\"China sourcing for UK homes, property developers and HMO landlords. Kitchens, furniture and interiors, a reply within 48 hours and a clear 3\u20135% sourcing fee.\" property=\"og:description\"/>\r\n<meta content=\"https://ikeng.co.uk/\" property=\"og:url\"/>\r\n<meta content=\"https://ikeng.co.uk/og-image.png\" property=\"og:image\"/>\r\n<meta content=\"1200\" property=\"og:image:width\"/>\r\n<meta content=\"630\" property=\"og:image:height\"/>\r\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\r\n<meta content=\"China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG\" name=\"twitter:title\"/>\r\n<meta content=\"China sourcing for UK homes, prop"
+  },
+  "https://www.ikeng.co.uk/": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/",
+    "chain": [
+      [
+        301,
+        "https://www.ikeng.co.uk/",
+        "https://ikeng.co.uk/"
+      ]
+    ],
+    "body": "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n<head>\r\n<!-- Google Tag Manager: gated behind cookie consent, see /cookie-consent.js -->\r\n<script defer=\"\" src=\"/cookie-consent.js\"></script>\r\n<script defer src=\"/lead-source.js\"></script>\r\n<meta charset=\"utf-8\"/>\r\n<meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/>\r\n<title>China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG</title>\r\n<meta content=\"China sourcing for UK homes, property developers and HMO landlords. Kitchens, furniture and interiors, a reply within 48 hours and a clear 3\u20135% sourcing fee.\" name=\"description\"/>\r\n<link href=\"https://ikeng.co.uk/\" rel=\"canonical\"/>\r\n<meta content=\"website\" property=\"og:type\"/>\r\n<meta content=\"IK ENG\" property=\"og:site_name\"/>\r\n<meta content=\"China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG\" property=\"og:title\"/>\r\n<meta content=\"China sourcing for UK homes, property developers and HMO landlords. Kitchens, furniture and interiors, a reply within 48 hours and a clear 3\u20135% sourcing fee.\" property=\"og:description\"/>\r\n<meta content=\"https://ikeng.co.uk/\" property=\"og:url\"/>\r\n<meta content=\"https://ikeng.co.uk/og-image.png\" property=\"og:image\"/>\r\n<meta content=\"1200\" property=\"og:image:width\"/>\r\n<meta content=\"630\" property=\"og:image:height\"/>\r\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\r\n<meta content=\"China Sourcing for UK Homes, Developers &amp; Landlords | IK ENG\" name=\"twitter:title\"/>\r\n<meta content=\"China sourcing for UK homes, prop"
+  },
+  "https://ikeng.co.uk/robots.txt": {
+    "status": 200,
+    "final": "https://ikeng.co.uk/robots.txt",
+    "chain": [],
+    "body": "User-agent: *\nDisallow: /downloads/\nAllow: /\n\nSitemap: https://ikeng.co.uk/sitemap.xml\n"
+  },
+  "https://ikeng.co.uk/.netlify/functions/send-guide": {
+    "status": 400,
+    "final": "https://ikeng.co.uk/.netlify/functions/send-guide",
+    "chain": [],
+    "body": "{\"error\":\"Valid name and email required.\"}"
+  }
+}

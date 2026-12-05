@@ -61,6 +61,17 @@ const email = () => JSON.parse(calls.find(c => c.url.includes('resend')).options
   assert.match(email().subject, /^New lead: Kim$/);
   assert.doesNotMatch(email().html, /Reply draft/);
 
+  // Shipping quotes must reach the owner, with shipment fields and a useful draft.
+  const shipping = await run('shipping-quote', { name: 'Pat', email: 'pat@example.com', phone: '07700900123', uk_postcode: 'M7 1AL', goods_description: 'Cabinets', shipping_method: 'Sea freight', supplier_city: 'Foshan' });
+  assert.equal(shipping.email, 'sent');
+  assert.equal(shipping.whatsapp, 'sent');
+  assert.match(email().subject, /New enquiry: Pat - Sea freight - M7 1AL/);
+  assert.match(email().text, /Cabinets/);
+  assert.match(email().text, /commercial invoice or proforma/);
+  assert.doesNotMatch(email().text, /factory options|in-house designer/);
+  assert.match(email().html, /pat%40example.com/);
+  assert.deepEqual(await run('shipping-quote', { 'bot-field': 'spam' }), { skipped: true });
+
   // Unknown forms, spam and malformed events are ignored.
   assert.deepEqual(await run('other-form', { name: 'x' }), { skipped: true });
   assert.deepEqual(await run('sourcing-brief', { name: 'x', 'bot-field': 'spam' }), { skipped: true });

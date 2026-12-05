@@ -10,6 +10,7 @@ const missing = value => !value || /^(to be confirmed|not specified|none|n\/a|-)
 const FORMS = {
   'sourcing-brief': { label: 'Sourcing brief', enquiry: true, type: 'ptype', place: 'location' },
   'package-brief': { label: 'Package builder brief', enquiry: true, type: 'property_type', place: 'delivery_postcode' },
+  'shipping-quote': { label: 'Shipping quote', enquiry: true, type: 'shipping_method', place: 'uk_postcode' },
   'trade-catalogue': { label: 'Trade catalogue request', enquiry: false },
   'guide-download': { label: 'Import guide download', enquiry: false }
 };
@@ -20,6 +21,15 @@ const SKIP = new Set(['bot-field', 'form-name', 'ip', 'user_agent', 'referrer'])
 
 // Questions for details a brief left blank, most useful first.
 const QUESTIONS = {
+  'shipping-quote': [
+    ['phone', 'The best phone or WhatsApp number to reach you'],
+    ['supplier_name', 'The supplier name'],
+    ['supplier_city', 'The collection city in China'],
+    ['goods_description', 'What the goods are'],
+    ['cartons_weight_volume', 'The carton count and approximate weight or volume'],
+    ['uk_postcode', 'Your UK delivery postcode'],
+    ['ready_date', 'When the goods will be ready for collection']
+  ],
   'sourcing-brief': [
     ['phone', 'The best phone or WhatsApp number to reach you'],
     ['units', 'How many rooms, units or properties this covers'],
@@ -42,6 +52,14 @@ const FURTHER = ['Site access for delivery (parking, stairs or lift)', 'Whether 
 
 function draftReply(form, data) {
   const first = (data.name || '').split(/\s+/)[0] || 'there';
+  if (form === 'shipping-quote') {
+    const asks = QUESTIONS[form].filter(([key]) => missing(data[key])).map(([, q]) => q);
+    return [`Hi ${first},`, '', 'Thank you for your shipping enquiry.', '',
+      'To prepare your shipping quote, could you send:',
+      ...asks.map(q => `- ${q}`), '- A commercial invoice or proforma',
+      '- Site access details for delivery (parking, stairs or lift)', '',
+      'Kind regards,', 'Sai', 'IK ENG | 07767 990007 | ikeng.co.uk'].join('\n');
+  }
   const spec = FORMS[form];
   // Lower-case ordinary words ("Whole house") but keep acronyms ("HMO", "BTR / PRS").
   const kind = (data[spec.type] || '').replace(/\b[A-Z][a-z]+\b/g, word => word.toLowerCase());
