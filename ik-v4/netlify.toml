@@ -13,6 +13,19 @@
 [build.processing.html]
   pretty_urls = false
 
+# Consolidate HTTP host variants directly; verify CDN HTTPS enforcement after deploy.
+[[redirects]]
+  from = "http://www.ikeng.co.uk/*"
+  to = "https://ikeng.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://ikeng.co.uk/*"
+  to = "https://ikeng.co.uk/:splat"
+  status = 301
+  force = true
+
 # Canonicalize www -> apex. GSC showed www.ikeng.co.uk/ being crawled and
 # ranked as a separate URL from the apex homepage, splitting ranking
 # signal between the two instead of consolidating it onto one.
@@ -519,5 +532,89 @@
 [[redirects]]
   from = "/buying-aluminium-pergola-from-china-what-to-check"
   to = "/buying-aluminium-pergola-from-china-what-to-check.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/barrel-vs-cabin-vs-infrared-sauna"
+  to = "/barrel-vs-cabin-vs-infrared-sauna.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/buying-a-garden-room-from-china-what-to-check"
+  to = "/buying-a-garden-room-from-china-what-to-check.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/buying-a-sauna-from-china-what-to-check"
+  to = "/buying-a-sauna-from-china-what-to-check.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/case-study-ireland-hotel-guest-rooms"
+  to = "/case-study-ireland-hotel-guest-rooms.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/case-study-malappuram-full-house"
+  to = "/case-study-malappuram-full-house.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/case-study-vatakara-house-chandeliers"
+  to = "/case-study-vatakara-house-chandeliers.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/garden-room-sourcing-china"
+  to = "/garden-room-sourcing-china.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/outdoor-sauna-planning-permission-uk"
+  to = "/outdoor-sauna-planning-permission-uk.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/pergola-sourcing-china"
+  to = "/pergola-sourcing-china.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/projects"
+  to = "/projects.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/sauna-electrical-requirements-uk"
+  to = "/sauna-electrical-requirements-uk.html"
+  status = 301
+  force = true
+
+# Match the canonical .html URL.
+[[redirects]]
+  from = "/sauna-sourcing-china"
+  to = "/sauna-sourcing-china.html"
   status = 301
   force = true
